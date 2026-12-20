@@ -1,0 +1,6 @@
+# Power BI local cache and backups
+*.pbix.bak
+.pbi/
+# never commit credentials
+.env
+*token*

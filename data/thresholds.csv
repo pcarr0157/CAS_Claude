@@ -1,0 +1,25 @@
+threshold_id,indicator_id,series_id,operator,threshold_value,active_from,meaning,rule_text,is_guess,note
+T01,I01,HBM4_PERBIT_RATIO,<,1.5,2026-09-22,Memory bind easing,2027 contracts settle below 1.5x per-bit,false,No per-bit reading yet; status will show NO DATA until you add one
+T02a,I02,,event,,2026-09-22,3nm bind easing,TSMC N2 ramp visibly relieves 3nm,false,
+T02b,I02,,event,,2026-09-22,ASIC slip,An ASIC program slips publicly,false,
+T03,I03,,event,,2026-09-22,Inference share disclosed,A hyperscaler discloses ASIC share of internal inference,false,
+T04a,I04,AGENT_TOKEN_CAP,<,100,2026-09-22,Inference supply binding,Free-tier token cap is cut,false,
+T04b,I04,AGENT_TOKEN_CAP,>,100,2026-09-22,Inference supply easing,Free-tier token cap is raised,false,
+T05a,I05,AGENT_BLOCKERS,>=,2,2026-09-22,Agent-surface enclosure spreading,A second major surface blocks agents,false,
+T05b,I05,,event,,2026-09-22,Paid agent access,A paid agent-access deal is announced,false,
+T06,I06,,event,,2026-09-22,Volatility becomes a permit condition,FERC approves PJM non-capacity-backed load (NCBL),false,
+T07a,I07,,event,,2026-09-22,800VDC delivered,First 1MW-rack hall energised,false,
+T07b,I07,,event,,2026-09-22,800VDC slip,Public slip announcement,false,
+T08a,I08,,event,,2026-09-22,Political gating resolved at ballot,3 Nov midterm outcome moves data-centre siting policy,true,Model names the date but not the outcome that counts; define it before scoring
+T08b,I08,,event,,2026-09-22,Siting preemption,A statewide siting-preemption law passes (either direction),false,
+T09a,I09,AI_IG_SPREAD,>,150,2026-09-22,Capital gate tightening,AI IG spread goes through 150bp,false,
+T09b,I09,AI_IG_SPREAD,<,95,2026-09-22,Capital gate reopening,AI IG spread goes below 95bp,false,
+T09c,I09,,event,,2026-09-22,Capital gate tightening,A jumbo AI deal fails to clear,false,
+T10,I10,,event,,2026-09-22,Market stopped discriminating,Pre-leased and unsecured spreads converge,true,Model gives no number for convergence; a gap under 10bp is a suggested rule you could add as a numeric threshold
+T11a,I11,,event,,2026-09-22,Optics standard set,OCI MSA ratification,false,
+T11b,I11,,event,,2026-09-22,CPO volume,First disclosed CPO volume order,false,
+T12a,I12,FED_FUNDS_UPPER,>=,4.25,2026-09-22,Second hike,Fed funds upper bound reaches 4.25% (a second hike),false,
+T12b,I12,UST_30Y,>,5.5,2026-09-22,Long-end stress,30y Treasury above 5.50%,true,Model says sustained; this rule fires on any single close above 5.50%
+T13,I13,,event,,2026-09-22,Demand-side price discovery,Anthropic lists publicly,false,
+T14a,I14,,event,,2026-09-22,Summit outcome,24 Sept summit produces a rare-earth extension beyond six months,true,Model frames this as an outcome to read; this wording is a guess at what counts as crossing
+T14b,I14,,event,,2026-09-22,Compound cliff,The 10 Nov rare-earth and tariff-truce expiries resolve differently (decouple),true,Same as forecast F2-2; wording is a guess

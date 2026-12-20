@@ -1,0 +1,15 @@
+indicator_id,layer,state_variable,observable,direction_at_v02,reading_at_v02,regime_change_threshold,model_page
+I01,Scarce components,Memory,HBM4 $/stack and per-bit premium,UP,~$550/stack vs ~$300 HBM3E,2027 contracts settle below 1.5x per-bit,13
+I02,Compute silicon,Wafer convergence,TSMC 3nm oversubscription,UP,~3x; 12-18 month lead times,N2 ramp relieves 3nm; or an ASIC program slips publicly,13
+I03,Heterogeneous inference,Inference share,NVDA share of inference,DOWN,~90% and projected to fall,A hyperscaler discloses ASIC share of internal inference,13
+I04,Agentic demand surface,Agentic demand,Muse free-tier token cap,NEW,100M tokens per week,Cap CUT = supply binding; cap RAISED = supply easing,13
+I05,Agentic demand surface,Agent-surface access,Commercial sites blocking agents,UP,Amazon blocking Muse,A second major surface blocks; or a paid agent-access deal,13
+I06,Power delivery,Load volatility,Ramp-rate compliance regimes,UP,<=10% of baseline proposed,FERC approves PJM NCBL (volatility becomes a permit condition),13
+I07,Power delivery,High-density power,800 VDC deployment,UP,MGX rack 2H26; full architecture 2027,First 1MW-rack hall energised; or a public slip announcement,13
+I08,Materials and permits,Political gating,Moratoriums and polling,UP,~300 moratoriums; 75% of voters opposed,3 Nov midterms; a statewide siting-preemption law either way,13
+I09,Exogenous: capital,Capital gating,AI IG spread vs broad IG index,UP,115bp vs 78bp,Through 150bp or a failed jumbo deal; sub-95bp = the gate reopening,13
+I10,Exogenous: capital,Contract-quality premium,Pre-leased project bond vs unsecured,UP,T+165 vs 115bp+,Convergence = the market has stopped discriminating,13
+I11,Next-gen optics,Optics,Channels per laser package,UP,8-ch ELSFP (1H27); 16-ch shown,OCI MSA ratification; or a first disclosed CPO volume order,13
+I12,Exogenous: macro,Policy rate,Fed funds and dots,UP,3.75-4.00%; 16 of 18 dots see more,Second hike (Oct or Dec); or 30y sustained above 5.50%,13
+I13,Expectations,Demand price discovery,Anthropic IPO,PENDING,~Nov; $1.5-4trn range,The listing itself,13
+I14,Exogenous: geopolitics,Chokepoint,Rare-earth suspension and tariff truce,UP,Both expire 10 Nov,24 Sept summit outcome; then the 10 Nov compound cliff,13

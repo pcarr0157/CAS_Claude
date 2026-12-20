@@ -1,0 +1,15 @@
+series_id,indicator_id,description,unit,source,source_url,how_to_update,is_public_series,expected_max_age_days
+HBM4_USD_STACK,I01,HBM4 contract price per stack,USD per stack,Memory-maker earnings calls and TrendForce press releases (manual),https://www.trendforce.com/presscenter/news,Read the latest press release and add a row,false,90
+HBM3E_USD_STACK,I01,HBM3E contract price per stack (comparison),USD per stack,Memory-maker earnings calls and TrendForce press releases (manual),https://www.trendforce.com/presscenter/news,Read the latest press release and add a row,false,90
+HBM4_PERBIT_RATIO,I01,HBM4 price per bit divided by HBM3E price per bit,ratio,Derived by you from reported prices and stack capacities (manual),,Compute from reported prices; the model gives no reading yet,false,90
+AGENT_TOKEN_CAP,I04,Meta Muse free-tier weekly token cap,million tokens per week,Meta Muse pricing page (manual),,Check the pricing page and add a row when it changes,false,30
+AGENT_BLOCKERS,I05,Major commercial sites publicly blocking consumer AI agents,count,News reports (manual),,Add a row with the new count when a site blocks or unblocks,false,30
+MORATORIUM_COUNT,I08,Local data-centre moratoriums in the US,count,News trackers (manual),,Add a row when a tracker publishes a new count,false,60
+PJM_CAPACITY_PRICE,I08,PJM Base Residual Auction clearing price (RTO); dated by delivery-year start,USD per MW-day,PJM auction reports,https://www.pjm.com/markets-and-operations/rpm,Add a row after each auction,true,400
+AI_IG_SPREAD,I09,Average spread of AI-related investment-grade issuers,bp,Dealer research quoted in news (manual; no free public series),,Add a row when a new figure is reported,false,30
+IG_INDEX_OAS,I09,ICE BofA US Corporate Index option-adjusted spread,bp,FRED series BAMLC0A0CM (FRED reports percent; the notebook converts to bp),https://fred.stlouisfed.org/series/BAMLC0A0CM,Download the CSV from FRED and upload it,true,7
+PRELEASED_SPREAD,I10,Spread on pre-leased HPC project bonds (Hut 8 Beacon Point),bp,News reports (manual),,Add a row when a new deal prices,false,90
+FED_FUNDS_UPPER,I12,Federal funds target range upper limit,percent,FRED series DFEDTARU,https://fred.stlouisfed.org/series/DFEDTARU,Download the CSV from FRED and upload it,true,7
+UST_30Y,I12,30-year Treasury constant-maturity yield,percent,FRED series DGS30,https://fred.stlouisfed.org/series/DGS30,Download the CSV from FRED and upload it,true,7
+CAPEX_TOP5_2026,,Top-five hyperscaler capex for calendar 2026 (context series; not one of the 14),USD bn,Company guidance as summarised in the model,,Update after each quarterly guide,false,120
+CAPEX_TOP5_2027E,,Top-five hyperscaler capex estimate for 2027 (context series; NVDA CFO figure),USD bn,Company guidance as summarised in the model,,Update after each quarterly guide,false,120

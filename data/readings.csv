@@ -1,0 +1,16 @@
+series_id,reading_date,value,source_note,is_model_figure
+HBM4_USD_STACK,2026-09-22,550,Model v0.2 page 3 and 13 (approximate),true
+HBM3E_USD_STACK,2026-09-22,300,Model v0.2 page 3 and 13 (approximate),true
+AGENT_TOKEN_CAP,2026-09-22,100,Model v0.2 page 5,true
+AGENT_BLOCKERS,2026-09-22,1,Model v0.2 page 5 (Amazon),true
+MORATORIUM_COUNT,2026-09-22,300,Model v0.2 page 6 (approximate),true
+PJM_CAPACITY_PRICE,2024-06-01,28.92,Model v0.2 page 6 (2024-25 delivery year),true
+PJM_CAPACITY_PRICE,2025-06-01,269.92,From memory of the 2025-26 auction result; NOT in the model - verify on pjm.com,false
+PJM_CAPACITY_PRICE,2026-06-01,329.17,Model v0.2 page 6 (2026-27 delivery year),true
+AI_IG_SPREAD,2026-09-22,115,Model v0.2 page 7,true
+IG_INDEX_OAS,2026-09-22,78,Model v0.2 page 7; replace with FRED history,true
+PRELEASED_SPREAD,2026-09-22,165,Model v0.2 page 7 and 13 (T+165),true
+FED_FUNDS_UPPER,2026-07-30,3.75,Model v0.1 state (3.50-3.75%) per v0.2 page 12; replace with FRED history,true
+FED_FUNDS_UPPER,2026-09-16,4.00,Model v0.2 page 12 (hike to 3.75-4.00%); replace with FRED history,true
+CAPEX_TOP5_2026,2026-09-22,800,Model v0.2 page 2 and 10,true
+CAPEX_TOP5_2027E,2026-09-22,1300,Model v0.2 page 2 and 10 (NVDA CFO),true
